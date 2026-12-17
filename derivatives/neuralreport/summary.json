@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T07:39:58+00:00",
-  "dataset_id": "10.6084_m9.figshare.15067200",
+  "generated_at": "2026-12-17T15:03:13+00:00",
+  "dataset_id": "nm001971",
   "dataset_title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T073953Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T150308Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "187a87995b8ebf1c",
+      "cache_root": "faf3d8f2a6d79f96",
       "complete": true
     },
-    "generated_at": "2026-12-17T07:39:53+00:00",
-    "invocation_id": "53c10f011ae64bc2b4619f3d77c45e37",
+    "generated_at": "2026-12-17T15:03:08+00:00",
+    "invocation_id": "faae09c390274cf794eb8e4fe0f1cad0",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0001907944679260254,
-        "overview": 0.0005738139152526855,
-        "data_volume": 0.0015428662300109863,
-        "study_overview": 0.2821301072835922,
-        "sensor3d": 0.00016270577907562256,
-        "events": 0.002073615789413452,
-        "evoked": 2.637505531311035e-06,
-        "decoding": 1.087784767150879e-06,
-        "drop_grid": 1.4454126358032227e-06,
-        "encoding": 9.08970832824707e-07,
-        "connectivity": 1.2665987014770508e-06,
-        "config": 0.00537341833114624,
-        "runtime": 0.0001163482666015625
+        "verdict": 0.00015094876289367676,
+        "overview": 0.0004912912845611572,
+        "data_volume": 0.0012862980365753174,
+        "study_overview": 0.2624403089284897,
+        "sensor3d": 0.00026598572731018066,
+        "events": 0.002206087112426758,
+        "evoked": 2.294778823852539e-06,
+        "decoding": 9.08970832824707e-07,
+        "drop_grid": 1.1175870895385742e-06,
+        "encoding": 8.046627044677734e-07,
+        "connectivity": 1.1771917343139648e-06,
+        "config": 0.005291789770126343,
+        "runtime": 0.00012318789958953857
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-17T07:39:53+00:00",
+      "recorded_at": "2026-12-17T15:03:08+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.4789266139268875,
-      "accounted_s": 0.36789412796497345,
-      "overhead_s": 0.11103248596191406,
+      "total_s": 0.4694274365901947,
+      "accounted_s": 0.35520224273204803,
+      "overhead_s": 0.11422519385814667,
       "phases": {
-        "events loading (Study.run)": 0.020039349794387817,
-        "events url map": 0.0018882006406784058,
-        "figures build": 0.0013596713542938232,
-        "verdict": 0.0001633763313293457,
-        "report + figures": 0.34444352984428406
+        "events loading (Study.run)": 0.02015039324760437,
+        "events url map": 0.0019353032112121582,
+        "figures build": 0.0014322549104690552,
+        "verdict": 0.00017651915550231934,
+        "report + figures": 0.33150777220726013
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T073953Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T150308Z_validation.single.html"
   },
   "failures": []
 }
