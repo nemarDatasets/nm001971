@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Seonghun Park": {
+      "orcid": "0000-0002-8676-1286"
+    },
+    "Do-Won Kim": {},
+    "Chang-Hee Han": {},
+    "Chang-Hwan Im": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.15067200.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001971",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001971",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "35.56 MB (4 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG dataset investigating whether changes in the emotional arousal of a group of viewers during movie screening can be estimated using steady-state visual-evoked potentials (SSVEP). This is a BIDS conversion of a public figshare deposit, stored in BrainVision format.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual-evoked potential"
+    },
+    {
+      "term": "emotional arousal"
+    },
+    {
+      "term": "movie screening"
+    },
+    {
+      "term": "group of individuals"
+    }
+  ],
+  "source_hash": "2d72cba70e6ad571a08aaaf636fd34f751b319a939955729a5c735d63f1b16f4"
+}
