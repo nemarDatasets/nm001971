@@ -1,0 +1,29 @@
+{
+  "Name": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Seonghun Park",
+    "Do-Won Kim",
+    "Chang-Hee Han",
+    "Chang-Hwan Im"
+  ],
+  "Acknowledgements": "Source: https://doi.org/10.6084/m9.figshare.15067200.v1",
+  "HowToAcknowledge": "Please cite 10.6084/m9.figshare.15067200.v1",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.15067200.v1",
+    "10.6084/m9.figshare.15067200.v1"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.15067200.v1",
+      "DOI": "10.6084/m9.figshare.15067200.v1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: de-identified public/redistributed dataset; no new human-subjects data collection by this conversion (see README Ethics)"
+  ]
+}
