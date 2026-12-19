@@ -1,5 +1,5 @@
 {
-  "TaskName": "rest",
+  "TaskName": "ssvep",
   "SamplingFrequency": 250.0,
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",

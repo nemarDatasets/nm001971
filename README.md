@@ -18,3 +18,7 @@ EthicsApprovals: exempt: de-identified public dataset, no human subjects researc
 
 ## Structure
 BIDS valid, 0 errors, .gitattributes pinned.
+
+## Task Scope
+
+Relabeled `task-ssvep` to match the SSVEP movie-screening experiment in the cited Figshare release.

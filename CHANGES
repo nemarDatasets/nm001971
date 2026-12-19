@@ -1,2 +1,5 @@
+1.0.1 2026-12-19
+  - Relabeled task-rest to task-ssvep to match the SSVEP movie-screening experiment.
+
 1.0.0 2026-12-17
   - Initial BIDS conversion from 10.6084/m9.figshare.15067200 via stg-w7-s39
