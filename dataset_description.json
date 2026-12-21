@@ -2,7 +2,7 @@
   "Name": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Seonghun Park",
@@ -11,10 +11,10 @@
     "Chang-Hwan Im"
   ],
   "Acknowledgements": "Source: https://doi.org/10.6084/m9.figshare.15067200.v1",
-  "HowToAcknowledge": "Please cite 10.6084/m9.figshare.15067200.v1",
+  "HowToAcknowledge": "Please cite https://doi.org/10.6084/m9.figshare.15067200.v1 and Park et al. (2021), Frontiers in Neuroinformatics 15:731236 (https://doi.org/10.3389/fninf.2021.731236).",
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.15067200.v1",
-    "10.6084/m9.figshare.15067200.v1"
+    "https://doi.org/10.3389/fninf.2021.731236"
   ],
   "SourceDatasets": [
     {
@@ -24,6 +24,6 @@
     }
   ],
   "EthicsApprovals": [
-    "No IRB approval necessary: This is a de-identified public archival dataset (10.6084/m9.figshare.15067200.v1) redistributed in BIDS format. No new human-subjects research data was collected for this dataset."
+    "All experimental protocols were approved by the institutional review board of Hanyang University (IRB No. HYI-14-167-11) according to the Declaration of Helsinki."
   ]
 }

@@ -1,5 +1,9 @@
-1.0.1 2026-12-19
+1.0.2	2026-12-21
+  - Added official CC-BY-4.0 LICENSE and Hanyang University IRB approval (HYI-14-167-11) verbatim across dataset_description.json and README.md.
+  - Updated README.md with SSVEP 6 Hz movie-screening paradigm details, single-subject vs 6-participant upstream Figshare scope (Data.mat, Questionnaire.mat, Data_Description.docx), exact directory layout, and scrubbed internal tokens.
+
+1.0.1	2026-12-19
   - Relabeled task-rest to task-ssvep to match the SSVEP movie-screening experiment.
 
-1.0.0 2026-12-17
-  - Initial BIDS conversion from 10.6084/m9.figshare.15067200 via stg-w7-s39
+1.0.0	2026-12-17
+  - Initial BIDS conversion from 10.6084/m9.figshare.15067200.
