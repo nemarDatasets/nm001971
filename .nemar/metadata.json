@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
-  "description": "This dataset is a BIDS conversion of a public figshare release on estimating emotional arousal changes in a group of individuals during movie screening using steady-state visual evoked potentials (SSVEP). It contains a single continuous EEG recording (11 channels, 250 Hz) of one participant watching a movie while SSVEP-eliciting visual stimuli were presented.",
-  "methods_description": "Continuous EEG was recorded with 11 channels at 250 Hz during movie viewing with SSVEP visual stimuli at different frequencies. The original EDF recording was converted to BrainVision format using pybv/MNE.",
+  "description": "EEG recording from a steady-state visual-evoked potential (SSVEP) paradigm in which participants watched emotionally arousing movie clips (fear and nervousness) overlaid on a 6 Hz colored-dot flicker background. The original study used the SSVEP response to estimate changes in emotional arousal across a group of viewers. This BIDS conversion contains a single continuous 11-channel EEG recording from one subject.",
+  "methods_description": "Participants watched two emotionally arousing video clips (Ju-on 2, 275 s; Bang! You're Dead, 270 s) superimposed on a background of alternating scattered colored-dot patterns presented at 6 frames/s to elicit a 6 Hz SSVEP. The original EEG was recorded at 512 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). The BIDS version is a BrainVision recording at 250 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,9 +19,6 @@
       "term": "EEG"
     },
     {
-      "term": "steady-state visual evoked potential"
-    },
-    {
       "term": "SSVEP"
     },
     {
@@ -34,6 +31,11 @@
       "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     }
   ],
   "related_identifiers": [
@@ -50,6 +52,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001971",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fninf.2021.731236",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -71,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "02af5d821d7f9f647d768223ed12434ec8fbc92fd23fb3df3c557329cb281608"
+  "source_hash": "087fd7f69d78386b50971825d612259619ee9b176ed0f32a72270bb4fce2f2db"
 }
