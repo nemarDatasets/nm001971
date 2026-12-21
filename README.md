@@ -11,6 +11,7 @@ Version: 1
 Converted from native format (.edf) to BrainVision (eeg) using pybv/mne.
 Task: ssvep, modality: eeg (BIDS dtype used: eeg)
 Number of recordings: 1
+Recording setup: 11 channels at 250 Hz
 Signals: listed in participants.tsv
 
 ## Task Description

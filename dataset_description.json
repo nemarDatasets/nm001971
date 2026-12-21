@@ -24,6 +24,6 @@
     }
   ],
   "EthicsApprovals": [
-    "exempt: de-identified public/redistributed dataset; no new human-subjects data collection by this conversion (see README Ethics)"
+    "No IRB approval necessary: This is a de-identified public archival dataset (10.6084/m9.figshare.15067200.v1) redistributed in BIDS format. No new human-subjects research data was collected for this dataset."
   ]
 }
