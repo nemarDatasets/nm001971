@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
-  "description": "A BIDS conversion of a public figshare dataset of EEG recorded during movie screening, used to estimate changes in emotional arousal in a group of individuals with steady-state visual-evoked potentials (SSVEP). Visual stimuli at different frequencies were presented while participants watched a movie. This release contains a single continuous recording converted from EDF to BrainVision format.",
-  "methods_description": "Original recordings were converted from native formats to BrainVision format using pybv/mne and organized according to BIDS. The task is labeled for the SSVEP movie-screening experiment.",
+  "description": "This dataset is a BIDS conversion of a public figshare release on estimating emotional arousal changes in a group of individuals during movie screening using steady-state visual evoked potentials (SSVEP). It contains a single continuous EEG recording (11 channels, 250 Hz) of one participant watching a movie while SSVEP-eliciting visual stimuli were presented.",
+  "methods_description": "Continuous EEG was recorded with 11 channels at 250 Hz during movie viewing with SSVEP visual stimuli at different frequencies. The original EDF recording was converted to BrainVision format using pybv/MNE.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +22,9 @@
       "term": "steady-state visual evoked potential"
     },
     {
+      "term": "SSVEP"
+    },
+    {
       "term": "emotional arousal"
     },
     {
@@ -31,11 +34,6 @@
       "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
-      "term": "Arousal",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c762672af8ff86437f2b7ad1ff70d6be4b5d4a2ac4c44b2b94849eebc8d854be"
+  "source_hash": "02af5d821d7f9f647d768223ed12434ec8fbc92fd23fb3df3c557329cb281608"
 }
