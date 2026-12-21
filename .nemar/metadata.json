@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
-  "description": "This dataset contains EEG recordings used to estimate changes in emotional arousal across a group of individuals watching a movie, using steady-state visual-evoked potentials (SSVEP). It is a BIDS conversion of a public figshare release. The work examines whether SSVEP responses can track group-level emotional arousal during movie screening.",
+  "description": "A BIDS conversion of a public figshare dataset of EEG recorded during movie screening, used to estimate changes in emotional arousal in a group of individuals with steady-state visual-evoked potentials (SSVEP). Visual stimuli at different frequencies were presented while participants watched a movie. This release contains a single continuous recording converted from EDF to BrainVision format.",
+  "methods_description": "Original recordings were converted from native formats to BrainVision format using pybv/mne and organized according to BIDS. The task is labeled for the SSVEP movie-screening experiment.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +25,17 @@
       "term": "emotional arousal"
     },
     {
-      "term": "movie screening"
+      "term": "movie watching"
     },
     {
-      "term": "SSVEP"
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "Arousal",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001143"
     }
   ],
   "related_identifiers": [
@@ -65,6 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Original recordings were converted from native formats to BrainVision format using pybv/mne and organized according to BIDS. The task is labeled for the SSVEP movie-screening experiment.",
-  "source_hash": "f26f49094e540d8b389035f3213b9d217c67dafcdaaee407b513d11b5a75a5f4"
+  "source_hash": "c762672af8ff86437f2b7ad1ff70d6be4b5d4a2ac4c44b2b94849eebc8d854be"
 }
