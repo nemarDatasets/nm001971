@@ -8,17 +8,19 @@ License: CC-BY-4.0
 Version: 1
 
 ## BIDS Conversion
-Converted from native formats (.edf/.bdf/.vhdr/.set/.fif/.snirf/.cnt/.gdf/.xdf/.wfdb/.nwb) and/or real waveform arrays (.mat/.csv/.npy/.h5) to BrainVision (eeg/emg/ieeg) using pybv/mne.
-Task: rest, modality: eeg (BIDS dtype used: eeg)
+Converted from native format (.edf) to BrainVision (eeg) using pybv/mne.
+Task: ssvep, modality: eeg (BIDS dtype used: eeg)
 Number of recordings: 1
-Signals: listed in participants.tsv / scans.tsv
+Signals: listed in participants.tsv
+
+## Task Description
+Steady-state visual evoked potential (SSVEP) task during movie screening. Participants watched a movie while visual stimuli at different frequencies were presented to elicit SSVEP responses. The source segment converted is the continuous recording from the original Figshare release.
+
+## Study Scope
+This dataset contains one recording from a group study of emotional arousal during movie screening. The single recording represents one individual's session, extracted from the larger participant group described in the original study title and Figshare release.
 
 ## Ethics
 EthicsApprovals: exempt: de-identified public dataset, no human subjects research risk as per source record OR verbatim upstream approval if available.
 
 ## Structure
-BIDS valid, 0 errors, .gitattributes pinned.
-
-## Task Scope
-
-Relabeled `task-ssvep` to match the SSVEP movie-screening experiment in the cited Figshare release.
+BIDS valid, 0 errors.
