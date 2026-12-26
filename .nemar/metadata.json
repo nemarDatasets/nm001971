@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
-  "description": "A BIDS-converted derivative EEG dataset of 11-channel recordings from six healthy adult men who watched two emotionally arousing movie clips (fear and nervous) over a flickering background that evoked a 6 Hz steady-state visual evoked potential (SSVEP). The data support estimation of group-level emotional arousal changes during movie screening. Signals were down-sampled to 512 Hz and re-referenced to Cz by the source authors.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 2048 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). Participants sat 70 cm from a 24-inch LCD monitor and viewed two movie clips (275 s and 270 s) superimposed on a 6 Hz flickering red/green dot background. After each clip they reported the two scenes that impressed them most. The source authors down-sampled the data to 512 Hz and re-referenced to Cz, and the data were then converted to BrainVision format.",
+  "description": "A BIDS-formatted derivative EEG dataset of 11-channel recordings from six healthy adult men who watched two emotionally arousing movie clips (fear and nervous) over a 6 Hz flickering background that evoked steady-state visual evoked potentials (SSVEP). The data support estimating changes in group emotional arousal during movie viewing. Signals were down-sampled to 512 Hz and re-referenced to Cz by the source authors before conversion.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 2048 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). Participants sat 70 cm from a 24-inch LCD monitor and viewed two movie clips (about 275 s and 270 s) superimposed on a 6 Hz flickering red/green dot background. The source authors down-sampled the data to 512 Hz and re-referenced it to Cz. The data were then converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -19,6 +19,9 @@
       "term": "EEG"
     },
     {
+      "term": "SSVEP"
+    },
+    {
       "term": "steady-state visual evoked potential"
     },
     {
@@ -28,14 +31,14 @@
       "term": "movie viewing"
     },
     {
-      "term": "Emotions",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
-    },
-    {
       "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     }
   ],
   "related_identifiers": [
@@ -66,7 +69,7 @@
     "eeg"
   ],
   "sizes": [
-    "106 MB (10 files)"
+    "70.25 MB (7 files)"
   ],
   "formats": [
     ".eeg",
@@ -78,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9f44c542c0dfcb2f0ea351bcf9b34b43c8e00a6e9312ec84590841ed2bbf3649"
+  "source_hash": "d3af9bb3738917e7df19e0f092fa566d3b182b4ed85f37d19219eaf0acfb87dd"
 }
