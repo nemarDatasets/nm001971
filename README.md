@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001971-blue)](https://doi.org/10.82901/nemar.nm001971)
+
 # Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential
 
 This is a derivative EEG dataset: a BIDS conversion of signals that the source authors had already down-sampled (2048 Hz to 512 Hz) and re-referenced to Cz. It holds 11-channel EEG from six healthy adult men who watched two emotionally arousing movie clips over a flickering background that evoked a 6 Hz steady-state visual evoked potential (SSVEP).
