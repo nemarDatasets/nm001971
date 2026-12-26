@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
-  "description": "EEG recording from a steady-state visual-evoked potential (SSVEP) paradigm in which participants watched emotionally arousing movie clips (fear and nervousness) overlaid on a 6 Hz colored-dot flicker background. The original study used the SSVEP response to estimate changes in emotional arousal across a group of viewers. This BIDS conversion contains a single continuous 11-channel EEG recording from one subject.",
-  "methods_description": "Participants watched two emotionally arousing video clips (Ju-on 2, 275 s; Bang! You're Dead, 270 s) superimposed on a background of alternating scattered colored-dot patterns presented at 6 frames/s to elicit a 6 Hz SSVEP. The original EEG was recorded at 512 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). The BIDS version is a BrainVision recording at 250 Hz.",
+  "description": "A BIDS-formatted derivative EEG dataset of 11-channel recordings from six healthy adult men who watched two emotionally arousing movie clips (fear and nervous) over a flickering background that evoked a 6 Hz steady-state visual evoked potential (SSVEP). The data support estimation of emotional arousal changes in a group of viewers from the SSVEP response. Signals were down-sampled from 2048 Hz to 512 Hz and referenced to Cz by the source authors before conversion to BrainVision format.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 2048 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). Participants sat 70 cm from a 24-inch LCD monitor and watched two movie clips (about 275 s and 270 s) superimposed on a background video of red/green dots flickering at 6 frames per second to evoke a 6 Hz SSVEP. After each clip, participants reported the two scenes that impressed them most.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Seonghun Park": {
       "orcid": "0000-0002-8676-1286"
@@ -19,13 +19,13 @@
       "term": "EEG"
     },
     {
-      "term": "SSVEP"
+      "term": "steady-state visual evoked potential"
     },
     {
       "term": "emotional arousal"
     },
     {
-      "term": "movie watching"
+      "term": "movie viewing"
     },
     {
       "term": "Evoked Potentials, Visual",
@@ -66,7 +66,7 @@
     "eeg"
   ],
   "sizes": [
-    "35.56 MB (4 files)"
+    "106 MB (10 files)"
   ],
   "formats": [
     ".eeg",
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "087fd7f69d78386b50971825d612259619ee9b176ed0f32a72270bb4fce2f2db"
+  "source_hash": "cf1a2ce3dd648472f1abe49fe856d9b2d4e53a7a97727bfd288bd1cb82a7c760"
 }
