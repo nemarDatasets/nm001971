@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
-  "description": "A BIDS-formatted derivative EEG dataset of 11-channel recordings from six healthy adult men who watched two emotionally arousing movie clips (fear and nervous) over a flickering background that evoked a 6 Hz steady-state visual evoked potential (SSVEP). The data support estimation of emotional arousal changes in a group of viewers from the SSVEP response. Signals were down-sampled from 2048 Hz to 512 Hz and referenced to Cz by the source authors before conversion to BrainVision format.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 2048 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). Participants sat 70 cm from a 24-inch LCD monitor and watched two movie clips (about 275 s and 270 s) superimposed on a background video of red/green dots flickering at 6 frames per second to evoke a 6 Hz SSVEP. After each clip, participants reported the two scenes that impressed them most.",
+  "description": "A BIDS-converted derivative EEG dataset of 11-channel recordings from six healthy adult men who watched two emotionally arousing movie clips (fear and nervous) over a flickering background that evoked a 6 Hz steady-state visual evoked potential (SSVEP). The data support estimation of group-level emotional arousal changes during movie screening. Signals were down-sampled to 512 Hz and re-referenced to Cz by the source authors.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 2048 Hz from 11 channels (Fp1, Fp2, F3, Fz, F4, PO3, POz, PO4, O1, Oz, O2). Participants sat 70 cm from a 24-inch LCD monitor and viewed two movie clips (275 s and 270 s) superimposed on a 6 Hz flickering red/green dot background. After each clip they reported the two scenes that impressed them most. The source authors down-sampled the data to 512 Hz and re-referenced to Cz, and the data were then converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,14 +28,14 @@
       "term": "movie viewing"
     },
     {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
       "term": "Emotions",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cf1a2ce3dd648472f1abe49fe856d9b2d4e53a7a97727bfd288bd1cb82a7c760"
+  "source_hash": "9f44c542c0dfcb2f0ea351bcf9b34b43c8e00a6e9312ec84590841ed2bbf3649"
 }
