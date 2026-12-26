@@ -1,8 +1,8 @@
 {
   "Name": "Estimation of Emotional Arousal Changes of a Group of Individuals during Movie Screening Using Steady-State Visual-Evoked Potential",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
-  "Version": "1.0.2",
+  "DatasetType": "derivative",
+  "Version": "1.1.0",
   "License": "CC-BY-4.0",
   "Authors": [
     "Seonghun Park",
@@ -25,5 +25,15 @@
   ],
   "EthicsApprovals": [
     "All experimental protocols were approved by the institutional review board of Hanyang University (IRB No. HYI-14-167-11) according to the Declaration of Helsinki."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Source authors' preprocessing",
+      "Description": "Down-sampling from 2048 Hz to 512 Hz, re-referencing to Cz and segmentation to the two movie clips, done before the figshare deposit."
+    },
+    {
+      "Name": "BIDS conversion",
+      "Description": "Data.mat rewritten as one BrainVision file per participant (32-bit float), without filtering or resampling."
+    }
   ]
 }

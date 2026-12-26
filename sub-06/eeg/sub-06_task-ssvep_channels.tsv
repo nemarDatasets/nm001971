@@ -1,0 +1,12 @@
+name	type	units	sampling_frequency	reference
+Fp1	EEG	µV	512	Cz
+Fp2	EEG	µV	512	Cz
+F3	EEG	µV	512	Cz
+Fz	EEG	µV	512	Cz
+F4	EEG	µV	512	Cz
+PO3	EEG	µV	512	Cz
+POz	EEG	µV	512	Cz
+PO4	EEG	µV	512	Cz
+O1	EEG	µV	512	Cz
+Oz	EEG	µV	512	Cz
+O2	EEG	µV	512	Cz

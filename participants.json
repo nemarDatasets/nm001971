@@ -1,5 +1,14 @@
 {
   "participant_id": {
-    "Description": "Participant identifier"
+    "Description": "Participant label, one per EEG participant."
+  },
+  "species": {
+    "Description": "Species of the participant."
+  },
+  "sex": {
+    "Description": "Sex; the paper reports that all six EEG participants were male.",
+    "Levels": {
+      "M": "male"
+    }
   }
 }

@@ -1,0 +1,20 @@
+{
+  "TaskName": "ssvep",
+  "TaskDescription": "Participants watched two emotionally arousing movie clips superimposed on a red/green dot background that changed at 6 frames per second to evoke a 6 Hz steady-state visual evoked potential.",
+  "InstitutionName": "Hanyang University",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "SamplingFrequency": 512,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "Cz",
+  "EEGGround": "driven right leg passive electrode",
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 545,
+  "EEGChannelCount": 11,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

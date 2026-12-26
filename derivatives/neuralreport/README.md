@@ -6,9 +6,9 @@ Automated signal quality and feasibility summary for `Estimation of Emotional Ar
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 1
-- **Recordings Loaded**: 1 / 1
-- **Total Recording Duration**: 0.9387 hours
-- **Sampling Frequencies (Hz)**: 250.0
+- **Subjects Analyzed**: 6
+- **Recordings Loaded**: 6 / 6
+- **Total Recording Duration**: 0.9083 hours
+- **Sampling Frequencies (Hz)**: 512.0
 - **Channel Counts**: {'min': 11, 'max': 11, 'median': 11.0, 'unique': [11]}
 - **Bad Channel Fraction**: 0.0000

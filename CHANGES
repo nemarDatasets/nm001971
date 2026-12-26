@@ -1,3 +1,9 @@
+1.1.0	2026-12-26
+  - Replaced the sub-01 signal. The earlier file read the source array in the wrong axis order, so time, channels and participants were mixed, and it gave the wrong sampling rate (250 Hz).
+  - Reconverted Data.mat for all 6 participants and both movie clips at 512 Hz with the source channel names.
+  - Added events files, corrected the power-line frequency to 60 Hz and the reference to Cz, and set DatasetType to derivative because the source signals were already down-sampled and re-referenced.
+  - Rewrote README.md to match these files.
+
 1.0.2	2026-12-21
   - Added official CC-BY-4.0 LICENSE and Hanyang University IRB approval (HYI-14-167-11) verbatim across dataset_description.json and README.md.
   - Updated README.md with SSVEP 6 Hz movie-screening paradigm details, single-subject vs 6-participant upstream Figshare scope (Data.mat, Questionnaire.mat, Data_Description.docx), exact directory layout, and scrubbed internal tokens.

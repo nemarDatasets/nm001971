@@ -1,0 +1,3 @@
+* annex.largefiles=nothing
+*.eeg annex.largefiles=anything
+derivatives/neuralreport/** annex.largefiles=nothing

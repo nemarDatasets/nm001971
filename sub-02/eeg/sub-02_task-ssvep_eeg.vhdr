@@ -1,0 +1,26 @@
+Brain Vision Data Exchange Header File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-02_task-ssvep_eeg.eeg
+MarkerFile=sub-02_task-ssvep_eeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=11
+SamplingInterval=1953.125
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=Fp1,Cz,1,µV
+Ch2=Fp2,Cz,1,µV
+Ch3=F3,Cz,1,µV
+Ch4=Fz,Cz,1,µV
+Ch5=F4,Cz,1,µV
+Ch6=PO3,Cz,1,µV
+Ch7=POz,Cz,1,µV
+Ch8=PO4,Cz,1,µV
+Ch9=O1,Cz,1,µV
+Ch10=Oz,Cz,1,µV
+Ch11=O2,Cz,1,µV

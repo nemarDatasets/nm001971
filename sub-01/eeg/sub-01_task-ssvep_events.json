@@ -1,0 +1,24 @@
+{
+  "onset": {
+    "Description": "Start of the movie-clip segment within this file.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the movie clip and of its EEG segment.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Movie clip on screen, named after the matching field of the source Data.mat.",
+    "Levels": {
+      "fear": "Edited clip from the horror film Ju-on 2 (2003), 275 s.",
+      "nervous": "Edited clip from Bang! You're Dead (1985), 270 s."
+    }
+  },
+  "value": {
+    "Description": "BrainVision stimulus marker code written during conversion; the source has no trigger channel.",
+    "Levels": {
+      "1": "fear",
+      "2": "nervous"
+    }
+  }
+}

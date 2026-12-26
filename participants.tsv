@@ -1,2 +1,7 @@
-participant_id
-sub-01
+participant_id	species	sex
+sub-01	homo sapiens	M
+sub-02	homo sapiens	M
+sub-03	homo sapiens	M
+sub-04	homo sapiens	M
+sub-05	homo sapiens	M
+sub-06	homo sapiens	M
