@@ -8,7 +8,7 @@
   "PowerLineFrequency": 60,
   "SoftwareFilters": "n/a",
   "EEGReference": "Cz",
-  "EEGGround": "driven right leg passive electrode",
+  "EEGGround": "BioSemi common mode sense (CMS) and driven right leg (DRL) electrodes in the posterior region",
   "RecordingType": "discontinuous",
   "RecordingDuration": 545,
   "EEGChannelCount": 11,

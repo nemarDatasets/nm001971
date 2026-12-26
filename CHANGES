@@ -1,3 +1,7 @@
+1.1.1	2026-12-26
+  - Clarified the ssvep task, clip markers and overlap between the EEG and survey cohorts.
+  - Documented the BioSemi CMS and DRL electrodes and distinguished the BrainVision storage unit from the unspecified source unit in the README and channel tables.
+
 1.1.0	2026-12-26
   - Replaced the sub-01 signal. The earlier file read the source array in the wrong axis order, so time, channels and participants were mixed, and it gave the wrong sampling rate (250 Hz).
   - Reconverted Data.mat for all 6 participants and both movie clips at 512 Hz with the source channel names.
