@@ -35,5 +35,6 @@
       "Name": "BIDS conversion",
       "Description": "Data.mat rewritten as one BrainVision file per participant (32-bit float), without filtering or resampling."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001971"
 }
